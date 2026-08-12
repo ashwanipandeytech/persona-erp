@@ -1,0 +1,100 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Request for Quotation (RFQ)</h1>
+    <p>Manage RFQs and compare vendor rates</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary">+ Create New RFQ</button>
+  </div>
+</div>
+
+<div class="module-nav">
+  <a routerLink="/purchase">Vendor Master</a>
+  <a routerLink="/purchase/rfq" class="active">Request for Quotation</a>
+</div>
+
+<div class="rfq-layout">
+  <div class="rfq-list">
+    <div class="card">
+      <div class="section-header">
+        <h3>Active RFQs</h3>
+        <span class="badge blue">3 Open</span>
+      </div>
+      
+      <div class="rfq-item active">
+        <div class="rfq-meta">
+          <strong>RFQ-2026-0042</strong>
+          <span class="date">Expires: 15 Aug 2026</span>
+        </div>
+        <p>10,000x Polycarbonate Granules</p>
+        <div class="rfq-status">
+          <span class="badge green">2 Bids Received</span>
+        </div>
+      </div>
+      
+      <div class="rfq-item">
+        <div class="rfq-meta">
+          <strong>RFQ-2026-0043</strong>
+          <span class="date">Expires: 18 Aug 2026</span>
+        </div>
+        <p>500x Corrugated Master Cartons</p>
+        <div class="rfq-status">
+          <span class="badge orange">Awaiting Bids</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="rfq-details">
+    <div class="card">
+      <div class="section-header">
+        <h3>RFQ-2026-0042: Polycarbonate Granules</h3>
+        <button class="btn-secondary">Close RFQ</button>
+      </div>
+      
+      <div class="info-grid">
+        <div class="info-box">
+          <span class="label">Required Qty</span>
+          <strong>10,000 kg</strong>
+        </div>
+        <div class="info-box">
+          <span class="label">Required By</span>
+          <strong>20 Aug 2026</strong>
+        </div>
+        <div class="info-box">
+          <span class="label">Target Price</span>
+          <strong>₹145/kg</strong>
+        </div>
+      </div>
+      
+      <h4 class="mt-4 mb-2">Vendor Bid Comparison</h4>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Vendor</th>
+            <th>Quoted Price (₹)</th>
+            <th>Lead Time</th>
+            <th>Payment Terms</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight">
+            <td>Global Polymers (⭐ 4.2)</td>
+            <td><strong>142.00 / kg</strong></td>
+            <td>5 Days</td>
+            <td>Net 30</td>
+            <td><button class="btn-primary btn-small">Award PO</button></td>
+          </tr>
+          <tr>
+            <td>Reliance Plastics (⭐ 4.5)</td>
+            <td>148.50 / kg</td>
+            <td>3 Days</td>
+            <td>Advance</td>
+            <td><button class="btn-secondary btn-small">Reject</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

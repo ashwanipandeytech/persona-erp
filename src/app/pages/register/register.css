@@ -1,0 +1,116 @@
+.register-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background: var(--color-bg-hover);
+  align-items: center;
+  justify-content: center;
+}
+
+.register-box {
+  background: var(--color-bg-white);
+  width: 100%;
+  max-width: 600px;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.register-box h2 {
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.step-indicator {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 1rem;
+}
+
+.step {
+  color: #888;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+.step.active {
+  color: var(--color-accent);
+  font-weight: bold;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+.form-group input[type="text"], .form-group input[type="email"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.url-input {
+  display: flex;
+  align-items: center;
+}
+
+.url-input input {
+  border-radius: 6px 0 0 6px !important;
+  flex: 1;
+}
+
+.url-suffix {
+  background: #eee;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-left: none;
+  border-radius: 0 6px 6px 0;
+  color: #666;
+}
+
+.module-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.module-option {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  cursor: pointer;
+  background: #fdfdfd;
+}
+
+.module-option:hover {
+  border-color: var(--color-accent);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.btn-primary { background: var(--color-accent); color: var(--color-text-light); border: none; padding: 0.75rem 1.5rem; border-radius: 6px; font-weight: bold; cursor: pointer; }
+.btn-secondary { background: var(--color-bg-white); color: var(--color-primary); border: 1px solid var(--color-border); padding: 0.75rem 1.5rem; border-radius: 6px; font-weight: bold; cursor: pointer; }

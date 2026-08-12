@@ -1,0 +1,17 @@
+<div class="toast-wrapper">
+  @for (toast of toastService.toasts(); track toast) {
+    <div class="toast-message" [ngClass]="toast.type">
+      @if (toast.type === 'success') {
+        <span class="icon">✅</span>
+      }
+      @if (toast.type === 'error') {
+        <span class="icon">❌</span>
+      }
+      @if (toast.type === 'info') {
+        <span class="icon">ℹ️</span>
+      }
+      <span class="text">{{ toast.message }}</span>
+      <button class="close-btn" (click)="toastService.remove(toast.id)">&times;</button>
+    </div>
+  }
+</div>

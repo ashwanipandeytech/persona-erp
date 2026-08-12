@@ -1,0 +1,64 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Outstanding Payments</h1>
+    <p>Monitor unpaid invoices and credit limits</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-secondary" (click)="exportReport()">Export Excel</button>
+  </div>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="Search Customer Name...">
+    </div>
+    <div class="filters">
+      <select>
+        <option>All Ageing</option>
+        <option>0 - 30 Days</option>
+        <option>31 - 60 Days</option>
+        <option>> 60 Days</option>
+      </select>
+    </div>
+  </div>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Customer Name</th>
+        <th>Total Outstanding</th>
+        <th>0-30 Days</th>
+        <th>31-60 Days</th>
+        <th>> 60 Days</th>
+        <th>Credit Limit</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Electro World</strong></td>
+        <td><span class="badge red">₹2,45,000</span></td>
+        <td>₹45,000</td>
+        <td>₹1,00,000</td>
+        <td><span class="badge red">₹1,00,000</span></td>
+        <td>₹5,00,000</td>
+        <td>
+          <button class="btn-icon" title="Send Reminder" (click)="sendReminder('Electro World')">📧</button>
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Tech Build Pvt Ltd</strong></td>
+        <td><span class="badge yellow">₹85,000</span></td>
+        <td>₹85,000</td>
+        <td>₹0</td>
+        <td>₹0</td>
+        <td>₹2,00,000</td>
+        <td>
+          <button class="btn-icon" title="Send Reminder" (click)="sendReminder('Tech Build Pvt Ltd')">📧</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

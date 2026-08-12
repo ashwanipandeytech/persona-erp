@@ -1,0 +1,172 @@
+import { Routes } from '@angular/router';
+import { MainLayout } from './layout/main-layout/main-layout';
+import { AdminDashboard } from './pages/admin-dashboard/admin-dashboard';
+import { Login } from './pages/login/login';
+import { authGuard } from './core/auth/auth-guard';
+import { CustomerMaster } from './pages/sales/customer-master/customer-master';
+import { ProductCatalogue } from './pages/sales/product-catalogue/product-catalogue';
+import { QuotationBuilder } from './pages/sales/quotation-builder/quotation-builder';
+import { Ledger as DealerLedger } from './pages/dealer/ledger/ledger';
+import { PlaceOrder } from './pages/dealer/place-order/place-order';
+import { MaterialIssue } from './pages/production/material-issue/material-issue';
+import { AssemblyTracking } from './pages/production/assembly-tracking/assembly-tracking';
+import { TestingStatus } from './pages/production/testing-status/testing-status';
+import { DailyProduction } from './pages/production/daily-production/daily-production';
+import { ProductionTarget } from './pages/production/production-target/production-target';
+import { ProductivityReport } from './pages/production/productivity-report/productivity-report';
+import { IncomingMaterial } from './pages/qc/incoming-material/incoming-material';
+import { CapaReport } from './pages/qc/capa-report/capa-report';
+import { RootCause } from './pages/qc/root-cause/root-cause';
+import { CartonManagement } from './pages/dispatch/carton-management/carton-management';
+import { InvoiceVerification } from './pages/dispatch/invoice-verification/invoice-verification';
+import { DeliveryConfirmation } from './pages/dispatch/delivery-confirmation/delivery-confirmation';
+import { PrototypeManagement } from './pages/r-and-d/prototype-management/prototype-management';
+import { BomApproval } from './pages/r-and-d/bom-approval/bom-approval';
+import { TestingRecords } from './pages/r-and-d/testing-records/testing-records';
+import { ProductRelease } from './pages/r-and-d/product-release/product-release';
+import { VendorMaster } from './pages/purchase/vendor-master/vendor-master';
+import { Rfq } from './pages/purchase/rfq/rfq';
+import { RateComparison } from './pages/purchase/rate-comparison/rate-comparison';
+import { PurchaseOrders } from './pages/purchase/purchase-orders/purchase-orders';
+import { MaterialReceipt } from './pages/purchase/material-receipt/material-receipt';
+import { PurchaseReturns } from './pages/purchase/purchase-returns/purchase-returns';
+import { VendorPerformance } from './pages/purchase/vendor-performance/vendor-performance';
+import { StockAudit } from './pages/inventory/stock-audit/stock-audit';
+import { StockAdjustment } from './pages/inventory/stock-adjustment/stock-adjustment';
+import { RawMaterials } from './pages/inventory/raw-materials/raw-materials';
+import { FinishedGoods } from './pages/inventory/finished-goods/finished-goods';
+import { Spares } from './pages/inventory/spares/spares';
+import { Barcoding } from './pages/inventory/barcoding/barcoding';
+import { StockTransfer } from './pages/inventory/stock-transfer/stock-transfer';
+import { Bom } from './pages/production/bom/bom';
+import { Planning } from './pages/production/planning/planning';
+import { WorkOrders } from './pages/production/work-orders/work-orders';
+import { Maintenance } from './pages/production/maintenance/maintenance';
+import { Inspection } from './pages/qc/inspection/inspection';
+import { Rejection } from './pages/qc/rejection/rejection';
+import { Packing } from './pages/dispatch/packing/packing';
+import { Tracking } from './pages/dispatch/tracking/tracking';
+import { Employees } from './pages/hr/employees/employees';
+import { Attendance } from './pages/hr/attendance/attendance';
+import { Payroll } from './pages/hr/payroll/payroll';
+import { Ledger as AccountsLedger } from './pages/accounts/ledger/ledger';
+import { Gst } from './pages/accounts/gst/gst';
+import { Payables } from './pages/accounts/payables/payables';
+import { CashBook } from './pages/accounts/cash-book/cash-book';
+import { Journal } from './pages/accounts/journal/journal';
+import { PaymentVouchers } from './pages/accounts/payment-vouchers/payment-vouchers';
+import { BankReconciliation } from './pages/accounts/bank-reconciliation/bank-reconciliation';
+import { PnlReport } from './pages/accounts/pnl-report/pnl-report';
+import { Warranty } from './pages/service/warranty/warranty';
+import { Register } from './pages/register/register';
+import { Rbac } from './pages/admin/rbac/rbac';
+import { TrackOrders } from './pages/dealer/track-orders/track-orders';
+import { WarrantyClaims } from './pages/dealer/warranty-claims/warranty-claims';
+import { RAndD } from './pages/r-and-d/r-and-d';
+import { PriceList } from './pages/sales/price-list/price-list';
+import { Discounts } from './pages/sales/discounts/discounts';
+import { SalesOrders } from './pages/sales/sales-orders/sales-orders';
+import { Invoices } from './pages/sales/invoices/invoices';
+import { OutstandingReport } from './pages/sales/outstanding-report/outstanding-report';
+import { SalesAnalytics } from './pages/sales/sales-analytics/sales-analytics';
+import { DownloadPriceList } from './pages/dealer/download-price-list/download-price-list';
+import { RaiseComplaint } from './pages/dealer/raise-complaint/raise-complaint';
+import { DownloadInvoice } from './pages/dealer/download-invoice/download-invoice';
+import { ComplaintRegistration } from './pages/service/complaint-registration/complaint-registration';
+import { WarrantyValidation } from './pages/service/warranty-validation/warranty-validation';
+import { ReplacementTracking } from './pages/service/replacement-tracking/replacement-tracking';
+import { ComplaintHistory } from './pages/service/complaint-history/complaint-history';
+import { LeaveManagement } from './pages/hr/leave-management/leave-management';
+import { PfEsi } from './pages/hr/pf-esi/pf-esi';
+import { PerformanceEvaluation } from './pages/hr/performance-evaluation/performance-evaluation';
+import { TrainingRecords } from './pages/hr/training-records/training-records';
+
+export const routes: Routes = [
+  { path: 'login', component: Login },
+  {
+    path: '',
+    component: MainLayout,
+    canActivate: [authGuard],
+    children: [
+      { path: '', component: AdminDashboard },
+      { path: 'sales', component: CustomerMaster },
+      { path: 'sales/products', component: ProductCatalogue },
+      { path: 'sales/price-list', component: PriceList },
+      { path: 'sales/discounts', component: Discounts },
+      { path: 'sales/quotes', component: QuotationBuilder },
+      { path: 'sales/orders', component: SalesOrders },
+      { path: 'sales/invoices', component: Invoices },
+      { path: 'sales/outstanding', component: OutstandingReport },
+      { path: 'sales/analytics', component: SalesAnalytics },
+      { path: 'ledger', component: DealerLedger },
+      { path: 'order', component: PlaceOrder },
+      { path: 'track', component: TrackOrders },
+      { path: 'claims', component: WarrantyClaims },
+      { path: 'dealer/download-price-list', component: DownloadPriceList },
+      { path: 'dealer/raise-complaint', component: RaiseComplaint },
+      { path: 'dealer/download-invoice', component: DownloadInvoice },
+      { path: 'purchase', component: VendorMaster },
+      { path: 'purchase/rfq', component: Rfq },
+      { path: 'purchase/rates', component: RateComparison },
+      { path: 'purchase/orders', component: PurchaseOrders },
+      { path: 'purchase/receipt', component: MaterialReceipt },
+      { path: 'purchase/returns', component: PurchaseReturns },
+      { path: 'purchase/performance', component: VendorPerformance },
+      { path: 'inventory', component: StockAudit },
+      { path: 'inventory/adjustment', component: StockAdjustment },
+      { path: 'inventory/raw', component: RawMaterials },
+      { path: 'inventory/finished', component: FinishedGoods },
+      { path: 'inventory/spares', component: Spares },
+      { path: 'inventory/barcoding', component: Barcoding },
+      { path: 'inventory/transfer', component: StockTransfer },
+      { path: 'production', component: Bom },
+      { path: 'production/planning', component: Planning },
+      { path: 'production/work-orders', component: WorkOrders },
+      { path: 'production/maintenance', component: Maintenance },
+      { path: 'production/material-issue', component: MaterialIssue },
+      { path: 'production/assembly', component: AssemblyTracking },
+      { path: 'production/testing', component: TestingStatus },
+      { path: 'production/daily', component: DailyProduction },
+      { path: 'production/target', component: ProductionTarget },
+      { path: 'production/productivity', component: ProductivityReport },
+      { path: 'qc', component: Inspection },
+      { path: 'qc/incoming', component: IncomingMaterial },
+      { path: 'qc/rejection', component: Rejection },
+      { path: 'qc/capa', component: CapaReport },
+      { path: 'qc/root-cause', component: RootCause },
+      { path: 'dispatch', component: Packing },
+      { path: 'dispatch/carton', component: CartonManagement },
+      { path: 'dispatch/verification', component: InvoiceVerification },
+      { path: 'dispatch/tracking', component: Tracking },
+      { path: 'dispatch/delivery', component: DeliveryConfirmation },
+      { path: 'hr', component: Employees },
+      { path: 'hr/attendance', component: Attendance },
+      { path: 'hr/payroll', component: Payroll },
+      { path: 'hr/leave-management', component: LeaveManagement },
+      { path: 'hr/pf-esi', component: PfEsi },
+      { path: 'hr/performance-evaluation', component: PerformanceEvaluation },
+      { path: 'hr/training-records', component: TrainingRecords },
+      { path: 'accounts', component: AccountsLedger },
+      { path: 'accounts/gst', component: Gst },
+      { path: 'accounts/payables', component: Payables },
+      { path: 'accounts/cash-book', component: CashBook },
+      { path: 'accounts/journal', component: Journal },
+      { path: 'accounts/vouchers', component: PaymentVouchers },
+      { path: 'accounts/reconciliation', component: BankReconciliation },
+      { path: 'accounts/pnl', component: PnlReport },
+      { path: 'service', component: Warranty },
+      { path: 'service/complaint-registration', component: ComplaintRegistration },
+      { path: 'service/warranty-validation', component: WarrantyValidation },
+      { path: 'service/replacement-tracking', component: ReplacementTracking },
+      { path: 'service/complaint-history', component: ComplaintHistory },
+      { path: 'randd', component: RAndD },
+      { path: 'randd/prototype', component: PrototypeManagement },
+      { path: 'randd/bom-approval', component: BomApproval },
+      { path: 'randd/testing', component: TestingRecords },
+      { path: 'randd/release', component: ProductRelease },
+      { path: 'admin/rbac', component: Rbac }
+    ]
+  },
+  { path: 'register', component: Register },
+  { path: '**', redirectTo: '' }
+];

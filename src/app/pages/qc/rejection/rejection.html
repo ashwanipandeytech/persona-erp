@@ -1,0 +1,47 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Rejection Tracking</h1>
+    <p>Track rejected components and materials</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary" (click)="action1()">+ Add Record</button>
+  </div>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="Search...">
+    </div>
+  </div>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Reference ID</th>
+        <th>Description</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>#REF-001</td>
+        <td>Dummy Data 1</td>
+        <td><span class="badge green">Active</span></td>
+        <td>
+          <button class="btn-icon" title="Process" (click)="action2('Item #001')">⚙️</button>
+        </td>
+      </tr>
+      <tr>
+        <td>#REF-002</td>
+        <td>Dummy Data 2</td>
+        <td><span class="badge yellow">Pending</span></td>
+        <td>
+          <button class="btn-icon" title="Process" (click)="action2('Item #002')">⚙️</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

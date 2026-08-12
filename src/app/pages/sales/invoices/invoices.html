@@ -1,0 +1,73 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Sales Invoices</h1>
+    <p>Manage tax invoices, proforma, and payments</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary" (click)="generateInvoice()">+ Generate Invoice</button>
+  </div>
+</div>
+
+<div class="module-nav">
+  <a routerLink="/sales">Customers</a>
+  <a routerLink="/sales/quotes">Quotations</a>
+  <a routerLink="/sales/orders">Sales Orders</a>
+  <a routerLink="/sales/invoices" class="active">Invoices</a>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="Search Invoice No or Customer...">
+    </div>
+    <div class="filters">
+      <select>
+        <option>All Status</option>
+        <option>Paid</option>
+        <option>Unpaid</option>
+        <option>Overdue</option>
+      </select>
+    </div>
+  </div>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Invoice No</th>
+        <th>Date</th>
+        <th>Customer</th>
+        <th>Total Amount</th>
+        <th>Balance Due</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>INV-2024-001</td>
+        <td>14 Aug 2024</td>
+        <td>Electro World</td>
+        <td>₹45,000</td>
+        <td>₹45,000</td>
+        <td><span class="badge yellow">Unpaid</span></td>
+        <td>
+          <button class="btn-icon" title="Download PDF" (click)="downloadInvoice('INV-2024-001')">📄</button>
+          <button class="btn-icon" title="Record Payment">💳</button>
+        </td>
+      </tr>
+      <tr>
+        <td>INV-2024-002</td>
+        <td>08 Aug 2024</td>
+        <td>Sunrise Electricals</td>
+        <td>₹1,20,000</td>
+        <td>₹0</td>
+        <td><span class="badge green">Paid</span></td>
+        <td>
+          <button class="btn-icon" title="Download PDF" (click)="downloadInvoice('INV-2024-002')">📄</button>
+          <button class="btn-icon" title="View Payment">💳</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

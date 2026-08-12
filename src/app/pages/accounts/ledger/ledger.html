@@ -1,0 +1,78 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>General Ledger (Accounts)</h1>
+    <p>Financial transaction records, trial balance, and voucher entry</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary">+ Create Voucher</button>
+  </div>
+</div>
+
+<div class="card summary-cards mb-4">
+  <div class="metric-card">
+    <span class="label">Total Assets</span>
+    <h2 class="value text-success">₹45,20,000</h2>
+  </div>
+  <div class="metric-card">
+    <span class="label">Total Liabilities</span>
+    <h2 class="value text-danger">₹12,40,000</h2>
+  </div>
+  <div class="metric-card">
+    <span class="label">Net Working Capital</span>
+    <h2 class="value text-primary">₹32,80,000</h2>
+  </div>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="Search vouchers or ledgers...">
+    </div>
+    <div class="filters">
+      <input type="date" value="2026-08-01" class="date-filter">
+      <span>to</span>
+      <input type="date" value="2026-08-12" class="date-filter">
+      <button class="btn-secondary">Filter</button>
+    </div>
+  </div>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Voucher No</th>
+        <th>Ledger Account</th>
+        <th>Particulars</th>
+        <th>Debit (₹)</th>
+        <th>Credit (₹)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>12 Aug 2026</td>
+        <td>JV-2608-050</td>
+        <td><strong>Bank A/C (HDFC)</strong></td>
+        <td>Payment received from Sunrise Electricals</td>
+        <td>50,000.00</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>12 Aug 2026</td>
+        <td>JV-2608-050</td>
+        <td><strong>Sundry Debtors</strong></td>
+        <td>Payment received from Sunrise Electricals</td>
+        <td></td>
+        <td>50,000.00</td>
+      </tr>
+      <tr class="highlight">
+        <td>11 Aug 2026</td>
+        <td>PV-2608-022</td>
+        <td><strong>Raw Material Purchase A/C</strong></td>
+        <td>Purchase from Global Polymers</td>
+        <td>1,42,000.00</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+</div>

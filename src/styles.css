@@ -1,0 +1,183 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root {
+  /* Colors */
+  --color-primary: #0f2027; /* Deep blue from mockups */
+  --color-secondary: #203a43;
+  --color-accent: #00bcd4; /* Teal accent */
+  --color-accent-hover: #00a0b5;
+  --color-bg-light: #f4f7f6;
+  --color-bg-dark: #2c3e50;
+  --color-bg-white: var(--color-bg-white);
+  --color-bg-hover: var(--color-bg-hover);
+  --color-text-dark: var(--color-text-dark);
+  --color-text-muted: #666666;
+  --color-text-light: var(--color-bg-white);
+  --color-border: var(--color-border);
+  
+  /* Sidebar Specific (to allow easy dark/light mode toggle of sidebar) */
+  --sidebar-bg: var(--color-primary);
+  --sidebar-text: var(--color-text-light);
+  --sidebar-hover-bg: rgba(255, 255, 255, 0.1);
+  --sidebar-active-border: var(--color-accent);
+  
+  /* Status Colors */
+  --color-success: #4caf50;
+  --color-success-bg: #e8f5e9;
+  --color-warning: #ff9800;
+  --color-warning-bg: var(--color-bg-white)3cd;
+  --color-danger: #f44336;
+  --color-danger-bg: #ffebee;
+  --color-info: #2196f3;
+  --color-info-bg: #e3f2fd;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Shadows and Layout */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.05);
+  --border-radius: var(--border-radius);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg-light);
+  color: var(--color-text-dark);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Global UI Components for Phase 2 and 3 */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.header-left h1 {
+  font-size: 24px;
+  color: var(--color-primary);
+  margin-bottom: 4px;
+}
+
+.header-left p {
+  color: var(--color-text-muted);
+  font-size: 14px;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+.btn-primary:hover {
+  background-color: var(--color-accent-hover);
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow-sm);
+  padding: 24px;
+}
+
+.table-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.search-box {
+  position: relative;
+  width: 300px;
+}
+.search-box .icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+}
+.search-box input {
+  width: 100%;
+  padding: 10px 10px 10px 36px;
+  border: 1px solid var(--color-border, #e0e0e0);
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.data-table th, .data-table td {
+  padding: 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border, #eee);
+}
+.data-table th {
+  font-weight: 600;
+  color: var(--color-text-muted);
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.badge.green {
+  background-color: var(--color-success-bg);
+  color: var(--color-success);
+}
+.badge.yellow {
+  background-color: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+.badge.red {
+  background-color: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  font-size: 16px;
+  padding: 4px;
+  color: var(--color-text-muted);
+  border-radius: 4px;
+}
+.btn-icon:hover {
+  background: var(--color-bg-light);
+  color: var(--color-primary);
+}

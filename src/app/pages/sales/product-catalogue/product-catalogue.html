@@ -1,0 +1,100 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Product Catalogue</h1>
+    <p>Manage product listings, stock status, and pricing</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary">+ Add Product</button>
+  </div>
+</div>
+
+<div class="module-nav">
+  <a routerLink="/sales">Customers</a>
+  <a routerLink="/sales/products" class="active">Product Catalogue</a>
+  <a routerLink="/sales/quotes">Quotations</a>
+</div>
+
+<div class="catalogue-controls">
+  <div class="search-box">
+    <span class="icon">🔍</span>
+    <input type="text" placeholder="Search product name or SKU...">
+  </div>
+  <div class="filters">
+    <select>
+      <option>All Categories</option>
+      <option>Switches</option>
+      <option>Wiring</option>
+      <option>Panels</option>
+    </select>
+  </div>
+</div>
+
+<div class="products-grid">
+  <!-- Product Card 1 -->
+  <div class="product-card">
+    <div class="product-image">
+      <img src="https://via.placeholder.com/200x150" alt="Product Image">
+      <span class="stock-badge in-stock">In Stock (450)</span>
+    </div>
+    <div class="product-details">
+      <span class="sku">SKU: SW-10A-WHT</span>
+      <h3>10A Modular Switch (White)</h3>
+      <p class="category">Category: Switches</p>
+      <div class="price-row">
+        <span class="price">₹120.00</span>
+        <button class="btn-secondary">Edit</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Card 2 -->
+  <div class="product-card">
+    <div class="product-image">
+      <img src="https://via.placeholder.com/200x150" alt="Product Image">
+      <span class="stock-badge low-stock">Low Stock (12)</span>
+    </div>
+    <div class="product-details">
+      <span class="sku">SKU: WR-2.5-RED</span>
+      <h3>2.5 sqmm Copper Wire (Red)</h3>
+      <p class="category">Category: Wiring</p>
+      <div class="price-row">
+        <span class="price">₹1,850.00</span>
+        <button class="btn-secondary">Edit</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Card 3 -->
+  <div class="product-card">
+    <div class="product-image">
+      <img src="https://via.placeholder.com/200x150" alt="Product Image">
+      <span class="stock-badge out-stock">Out of Stock</span>
+    </div>
+    <div class="product-details">
+      <span class="sku">SKU: PN-4W-MCB</span>
+      <h3>4-Way MCB Panel Box</h3>
+      <p class="category">Category: Panels</p>
+      <div class="price-row">
+        <span class="price">₹450.00</span>
+        <button class="btn-secondary">Edit</button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Product Card 4 -->
+  <div class="product-card">
+    <div class="product-image">
+      <img src="https://via.placeholder.com/200x150" alt="Product Image">
+      <span class="stock-badge in-stock">In Stock (1,200)</span>
+    </div>
+    <div class="product-details">
+      <span class="sku">SKU: SK-16A-WHT</span>
+      <h3>16A Power Socket (White)</h3>
+      <p class="category">Category: Switches</p>
+      <div class="price-row">
+        <span class="price">₹180.00</span>
+        <button class="btn-secondary">Edit</button>
+      </div>
+    </div>
+  </div>
+</div>

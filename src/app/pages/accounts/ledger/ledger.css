@@ -1,0 +1,50 @@
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+.page-header h1 { font-size: 1.5rem; color: var(--color-primary); margin-bottom: 0.25rem; }
+.page-header p { color: #666; font-size: 0.9rem; }
+
+.card {
+  background: var(--color-bg-white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-md);
+  padding: 1.5rem;
+}
+
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+.mb-4 { margin-bottom: 1.5rem; }
+
+.metric-card .label { display: block; font-size: 0.9rem; color: #666; margin-bottom: 0.5rem; }
+.metric-card .value { font-size: 1.75rem; }
+.text-success { color: var(--color-success); }
+.text-danger { color: var(--color-danger); }
+.text-primary { color: var(--color-primary); }
+
+.table-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.search-box { position: relative; width: 300px; }
+.search-box .icon { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); }
+.search-box input { width: 100%; padding: 0.5rem 1rem 0.5rem 2.5rem; border: 1px solid var(--color-border); border-radius: 6px; }
+
+.filters { display: flex; align-items: center; gap: 0.75rem; }
+.date-filter { padding: 0.5rem; border: 1px solid var(--color-border); border-radius: 6px; }
+
+.btn-primary { background: var(--color-accent); color: var(--color-text-light); border: none; padding: 0.75rem 1.5rem; border-radius: 6px; font-weight: bold; }
+.btn-secondary { background: var(--color-bg-white); color: var(--color-primary); border: 1px solid var(--color-border); padding: 0.5rem 1rem; border-radius: 6px; font-weight: bold; }
+
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th, .data-table td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--color-border); }
+.data-table th { background: var(--color-bg-hover); font-weight: 600; font-size: 0.9rem; }
+.data-table tbody tr.highlight { background: #fdf5e6; }

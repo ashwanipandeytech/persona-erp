@@ -1,0 +1,62 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Discount Management</h1>
+    <p>Manage seasonal offers and dealer-specific bulk discounts</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary" (click)="addDiscount()">+ Add Scheme</button>
+  </div>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="Search Scheme Name...">
+    </div>
+    <div class="filters">
+      <select>
+        <option>All Status</option>
+        <option>Active</option>
+        <option>Expired</option>
+      </select>
+    </div>
+  </div>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Scheme Name</th>
+        <th>Discount %</th>
+        <th>Valid From</th>
+        <th>Valid Till</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Diwali Bonanza 2024</td>
+        <td>15%</td>
+        <td>01 Oct 2024</td>
+        <td>15 Nov 2024</td>
+        <td><span class="badge yellow">Upcoming</span></td>
+        <td>
+          <button class="btn-icon">✏️</button>
+          <button class="btn-icon" (click)="toggleStatus('Diwali Bonanza 2024')">⏯️</button>
+        </td>
+      </tr>
+      <tr>
+        <td>Summer Bulk Order (Tier 1)</td>
+        <td>10%</td>
+        <td>01 Apr 2024</td>
+        <td>31 May 2024</td>
+        <td><span class="badge red">Expired</span></td>
+        <td>
+          <button class="btn-icon">✏️</button>
+          <button class="btn-icon" (click)="toggleStatus('Summer Bulk Order')">⏯️</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

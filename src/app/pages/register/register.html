@@ -1,0 +1,55 @@
+<div class="register-container">
+  <div class="register-box">
+    <h2>Client Self-Registration</h2>
+    <p class="subtitle">Purchase modules and provision your isolated workspace.</p>
+    
+    <div class="step-indicator">
+      <div class="step active">1. Details</div>
+      <div class="step">2. Modules</div>
+      <div class="step">3. Checkout</div>
+    </div>
+    
+    <form>
+      <div class="form-group">
+        <label>Company Name</label>
+        <input type="text" placeholder="e.g. Persona Electricals">
+      </div>
+      
+      <div class="form-group">
+        <label>Admin Email</label>
+        <input type="email" placeholder="admin@company.com">
+      </div>
+      
+      <div class="form-group">
+        <label>Desired Workspace URL</label>
+        <div class="url-input">
+          <input type="text" placeholder="company-name">
+          <span class="url-suffix">.persona-erp.com</span>
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label>A-La-Carte Modules (Select to License)</label>
+        <div class="module-grid">
+          <label class="module-option">
+            <input type="checkbox" checked disabled> Core Framework
+          </label>
+          <label class="module-option">
+            <input type="checkbox" checked> Sales & CRM
+          </label>
+          <label class="module-option">
+            <input type="checkbox"> Production & BOM
+          </label>
+          <label class="module-option">
+            <input type="checkbox"> Quality Control
+          </label>
+        </div>
+      </div>
+      
+      <div class="form-actions">
+        <button type="button" class="btn-secondary" routerLink="/login">Back to Login</button>
+        <button type="button" class="btn-primary">Generate Tenant Workspace</button>
+      </div>
+    </form>
+  </div>
+</div>

@@ -1,0 +1,82 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Sales Orders</h1>
+    <p>Track and manage customer orders before dispatch</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary" (click)="addOrder()">+ Create Sales Order</button>
+  </div>
+</div>
+
+<div class="module-nav">
+  <a routerLink="/sales">Customers</a>
+  <a routerLink="/sales/quotes">Quotations</a>
+  <a routerLink="/sales/orders" class="active">Sales Orders</a>
+  <a routerLink="/sales/invoices">Invoices</a>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="Search SO Number or Customer...">
+    </div>
+    <div class="filters">
+      <select>
+        <option>All Status</option>
+        <option>Pending</option>
+        <option>In Production</option>
+        <option>Ready to Dispatch</option>
+        <option>Dispatched</option>
+      </select>
+    </div>
+  </div>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>SO Number</th>
+        <th>Date</th>
+        <th>Customer</th>
+        <th>Amount</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>SO-2024-001</td>
+        <td>12 Aug 2024</td>
+        <td>Electro World</td>
+        <td>₹45,000</td>
+        <td><span class="badge yellow">Pending</span></td>
+        <td>
+          <button class="btn-icon" title="Process" (click)="processOrder('SO-2024-001')">⚙️</button>
+          <button class="btn-icon">📄</button>
+        </td>
+      </tr>
+      <tr>
+        <td>SO-2024-002</td>
+        <td>10 Aug 2024</td>
+        <td>Sunrise Electricals</td>
+        <td>₹1,20,000</td>
+        <td><span class="badge blue">In Production</span></td>
+        <td>
+          <button class="btn-icon" title="Process" (click)="processOrder('SO-2024-002')">⚙️</button>
+          <button class="btn-icon">📄</button>
+        </td>
+      </tr>
+      <tr>
+        <td>SO-2024-003</td>
+        <td>05 Aug 2024</td>
+        <td>Tech Build Pvt Ltd</td>
+        <td>₹12,500</td>
+        <td><span class="badge green">Ready</span></td>
+        <td>
+          <button class="btn-icon" title="Process" (click)="processOrder('SO-2024-003')">⚙️</button>
+          <button class="btn-icon">📄</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

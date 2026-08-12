@@ -1,0 +1,71 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Vendor Master</h1>
+    <p>Manage supplier profiles, ratings, and contact information</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary">+ Add New Vendor</button>
+  </div>
+</div>
+
+<div class="module-nav">
+  <a routerLink="/purchase" class="active">Vendor Master</a>
+  <a routerLink="/purchase/rfq">Request for Quotation</a>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="Search by name, GST, or category...">
+    </div>
+    <div class="filters">
+      <select>
+        <option>All Categories</option>
+        <option>Raw Material</option>
+        <option>Packaging</option>
+      </select>
+      <button class="btn-secondary">Export Excel</button>
+    </div>
+  </div>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Vendor ID</th>
+        <th>Company Name</th>
+        <th>Category</th>
+        <th>Rating</th>
+        <th>GST Number</th>
+        <th>Payment Terms</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>VND-5001</td>
+        <td><strong>Global Polymers</strong></td>
+        <td><span class="badge blue">Raw Material</span></td>
+        <td><span class="rating">⭐⭐⭐⭐ (4.2)</span></td>
+        <td>27AAPCG5566D1Z2</td>
+        <td>Net 30 Days</td>
+        <td>
+          <button class="btn-icon">✏️</button>
+          <button class="btn-icon">📄</button>
+        </td>
+      </tr>
+      <tr>
+        <td>VND-5002</td>
+        <td><strong>Apex Packaging</strong></td>
+        <td><span class="badge orange">Packaging</span></td>
+        <td><span class="rating">⭐⭐⭐⭐⭐ (4.8)</span></td>
+        <td>07AABCT9988E1Z5</td>
+        <td>Advance</td>
+        <td>
+          <button class="btn-icon">✏️</button>
+          <button class="btn-icon">📄</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

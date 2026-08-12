@@ -1,0 +1,76 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Stock Audit & Reconciliation</h1>
+    <p>Live inventory tracking, scanner feeds, and discrepancy management</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary">Start New Audit</button>
+  </div>
+</div>
+
+<div class="module-nav">
+  <a routerLink="/inventory" class="active">Stock Audit</a>
+  <a routerLink="/inventory/adjustment">Stock Adjustment</a>
+</div>
+
+<div class="audit-layout">
+  <div class="card live-feed">
+    <h3>Scanner Feed</h3>
+    <div class="scan-area">
+      <div class="scanner-placeholder">
+        <div class="scan-line"></div>
+        <span>Awaiting Barcode Scan...</span>
+      </div>
+      <input type="text" placeholder="Or enter barcode manually" class="manual-input">
+    </div>
+    
+    <div class="recent-scans">
+      <h4>Recent Scans</h4>
+      <div class="scan-item success">
+        <span>WR-2.5-RED</span>
+        <span class="qty">+1</span>
+      </div>
+      <div class="scan-item success">
+        <span>SW-10A-WHT</span>
+        <span class="qty">+1</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="card discrepancy-table">
+    <div class="section-header">
+      <h3>Audit Discrepancies</h3>
+      <button class="btn-secondary">Export Report</button>
+    </div>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>SKU</th>
+          <th>Bin Location</th>
+          <th>System Qty</th>
+          <th>Scanned Qty</th>
+          <th>Variance</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>PN-4W-MCB</td>
+          <td>A1-04</td>
+          <td>450</td>
+          <td>448</td>
+          <td class="text-danger">-2</td>
+          <td><span class="badge red">Missing</span></td>
+        </tr>
+        <tr>
+          <td>SK-16A-WHT</td>
+          <td>C3-12</td>
+          <td>1200</td>
+          <td>1200</td>
+          <td class="text-success">0</td>
+          <td><span class="badge green">Matched</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

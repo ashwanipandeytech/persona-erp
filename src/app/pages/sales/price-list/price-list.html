@@ -1,0 +1,63 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Price List Management</h1>
+    <p>Manage standard pricing and dealer-specific variants</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-primary" (click)="updatePrices()">Import Updated Prices</button>
+  </div>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="search-box">
+      <span class="icon">🔍</span>
+      <input type="text" placeholder="Search Product Code or Name...">
+    </div>
+    <div class="filters">
+      <select>
+        <option>Standard Region</option>
+        <option>North India</option>
+        <option>South India</option>
+      </select>
+    </div>
+  </div>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Product Code</th>
+        <th>Product Name</th>
+        <th>Base Price (₹)</th>
+        <th>Dealer Price (₹)</th>
+        <th>MRP (₹)</th>
+        <th>Tax Slab</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>PRD-101</td>
+        <td>LED Panel 12W Square</td>
+        <td>150.00</td>
+        <td>180.00</td>
+        <td>299.00</td>
+        <td>18% GST</td>
+        <td>
+          <button class="btn-icon">✏️</button>
+        </td>
+      </tr>
+      <tr>
+        <td>PRD-102</td>
+        <td>Smart Switch 4-Node</td>
+        <td>850.00</td>
+        <td>950.00</td>
+        <td>1499.00</td>
+        <td>18% GST</td>
+        <td>
+          <button class="btn-icon">✏️</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

@@ -1,0 +1,127 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>Quotation Builder</h1>
+    <p>Create and manage sales quotations</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-secondary">Save Draft</button>
+    <button class="btn-primary">Generate Quote</button>
+  </div>
+</div>
+
+<div class="module-nav">
+  <a routerLink="/sales">Customers</a>
+  <a routerLink="/sales/products">Product Catalogue</a>
+  <a routerLink="/sales/quotes" class="active">Quotations</a>
+</div>
+
+<div class="builder-layout">
+  <div class="builder-main">
+    <div class="card section-card">
+      <h3>Customer Details</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Select Customer</label>
+          <select>
+            <option>Electro World (CUST-1001)</option>
+            <option>Sunrise Electricals (CUST-1003)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Quotation Date</label>
+          <input type="date" value="2026-08-12">
+        </div>
+        <div class="form-group">
+          <label>Valid Until</label>
+          <input type="date" value="2026-09-12">
+        </div>
+      </div>
+    </div>
+
+    <div class="card section-card">
+      <div class="section-header">
+        <h3>Line Items</h3>
+        <button class="btn-text">+ Add Item</button>
+      </div>
+      
+      <table class="items-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th width="100">Qty</th>
+            <th width="120">Unit Price</th>
+            <th width="100">Discount %</th>
+            <th width="120">Total</th>
+            <th width="50"></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <select>
+                <option>10A Modular Switch (White)</option>
+                <option>16A Power Socket (White)</option>
+              </select>
+            </td>
+            <td><input type="number" value="100"></td>
+            <td><input type="text" value="₹120.00" disabled></td>
+            <td><input type="number" value="5"></td>
+            <td><strong>₹11,400.00</strong></td>
+            <td><button class="btn-icon delete">🗑️</button></td>
+          </tr>
+          <tr>
+            <td>
+              <select>
+                <option>4-Way MCB Panel Box</option>
+              </select>
+            </td>
+            <td><input type="number" value="20"></td>
+            <td><input type="text" value="₹450.00" disabled></td>
+            <td><input type="number" value="10"></td>
+            <td><strong>₹8,100.00</strong></td>
+            <td><button class="btn-icon delete">🗑️</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="builder-sidebar">
+    <div class="card summary-card">
+      <h3>Quotation Summary</h3>
+      
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span>₹19,500.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Discount</span>
+        <span class="text-danger">-₹1,050.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Taxable Amount</span>
+        <span>₹18,450.00</span>
+      </div>
+      <div class="summary-row">
+        <span>CGST (9%)</span>
+        <span>₹1,660.50</span>
+      </div>
+      <div class="summary-row">
+        <span>SGST (9%)</span>
+        <span>₹1,660.50</span>
+      </div>
+      <hr>
+      <div class="summary-row grand-total">
+        <span>Grand Total</span>
+        <span>₹21,771.00</span>
+      </div>
+
+      <div class="notes-section">
+        <label>Terms & Conditions</label>
+        <textarea rows="4">1. Payment 100% advance.
+2. Delivery within 7 days.
+3. Quotation valid for 30 days.</textarea>
+      </div>
+    </div>
+  </div>
+</div>

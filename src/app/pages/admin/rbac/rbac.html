@@ -1,0 +1,69 @@
+<div class="page-header">
+  <div class="header-left">
+    <h1>RBAC Matrix & Security</h1>
+    <p>Zero-Hardcoding permission controls (Admin Only)</p>
+  </div>
+  <div class="header-right">
+    <button class="btn-secondary mr-2">Create Custom Role</button>
+    <button class="btn-primary">Save Permission State</button>
+  </div>
+</div>
+
+<div class="card table-container">
+  <div class="table-actions">
+    <div class="filters">
+      <select>
+        <option>Select Role to Edit</option>
+        <option>Store Manager</option>
+        <option>Production Supervisor</option>
+        <option>Dispatch Executive</option>
+      </select>
+    </div>
+    <span class="text-muted">Dynamic Permission Mapping Active</span>
+  </div>
+
+  <table class="data-table mt-4">
+    <thead>
+      <tr>
+        <th>Module / Feature Area</th>
+        <th class="text-center">View</th>
+        <th class="text-center">Create</th>
+        <th class="text-center">Edit</th>
+        <th class="text-center">Delete</th>
+        <th class="text-center">Approve (Special)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Inventory & Audit</strong></td>
+        <td class="text-center"><input type="checkbox" checked></td>
+        <td class="text-center"><input type="checkbox" checked></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><strong>Production Orders</strong></td>
+        <td class="text-center"><input type="checkbox" checked></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+      </tr>
+      <tr>
+        <td><strong>Dispatch & Packing</strong></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+        <td class="text-center"><input type="checkbox"></td>
+      </tr>
+    </tbody>
+  </table>
+  
+  <div class="security-log mt-4">
+    <h4>Recent Audit Logs</h4>
+    <p class="text-danger">Failed login attempt on tenant <code>persona-electricals</code> (IP: 192.168.1.100)</p>
+    <p class="text-success">Admin updated RBAC matrix for <code>Store Manager</code></p>
+  </div>
+</div>
