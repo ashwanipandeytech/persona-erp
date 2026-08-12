@@ -137,9 +137,4 @@ export class Sidebar {
 
     return links;
   });
-
-  logout() {
-    this.authService.logout();
-    this.router.navigate(['/login']);
-  }
 }

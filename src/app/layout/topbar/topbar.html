@@ -2,9 +2,12 @@
   <div class="search-bar">
     <input type="text" placeholder="Search modules, POs, items...">
   </div>
-  <div class="user-profile">
+  <div class="user-profile" style="display: flex; align-items: center; gap: 16px;">
     <div class="notification-icon">🔔</div>
-    <div class="avatar">MD</div>
-    <span>Admin / MD</span>
+    <div class="avatar" style="background: var(--color-primary); color: white; width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 12px;">MD</div>
+    <span>{{ role() || 'User' }}</span>
+    <button (click)="logout()" class="btn-icon" style="margin-left: 8px; font-size: 14px;" title="Logout">
+      🚪 Logout
+    </button>
   </div>
 </header>
